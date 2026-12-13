@@ -1,0 +1,32 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yourname.hack-menu",
+	"name": "Hack Menu",
+	"version": "v1.1.0",
+	"developer": "yourname",
+	"description": "Noclip with accuracy, Speedhack, Hitboxes, StartPos Switcher and Unlock All. Cheated attempts are never saved.",
+	"settings": {
+		"open-key": {
+			"type": "keybind",
+			"name": "Open Hack Menu",
+			"description": "Press this key to open the Hack Menu from anywhere.",
+			"default": "Tab"
+		},
+		"prev-startpos": {
+			"type": "keybind",
+			"name": "Previous StartPos",
+			"default": "Q"
+		},
+		"next-startpos": {
+			"type": "keybind",
+			"name": "Next StartPos",
+			"default": "E"
+		}
+	}
+}
